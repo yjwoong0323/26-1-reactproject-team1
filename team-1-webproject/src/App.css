@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  background-color: #f0ede8;
+  min-height: 100vh;
+}
+
+/* ───────────────────────────────────────────
+   Home Screen
+─────────────────────────────────────────── */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.home-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c2c2a;
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.home-subtitle {
+  font-size: 16px;
+  color: #888780;
+  margin-bottom: 48px;
+}
+
+.game-cards {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.game-card {
+  width: 260px;
+  background: #fff;
+  border: 1.5px solid #d3d1c7;
+  border-radius: 20px;
+  padding: 36px 24px;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.game-card:hover {
+  border-color: #1d9e75;
+  box-shadow: 0 4px 20px rgba(29, 158, 117, 0.15);
+  transform: translateY(-2px);
+}
+
+.game-card-icon {
+  font-size: 48px;
+  line-height: 1;
+}
+
+.game-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c2c2a;
+}
+
+.game-card-desc {
+  font-size: 13px;
+  color: #888780;
+  line-height: 1.5;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 20px 20px 0;
+  padding: 8px 16px;
+  background: #fff;
+  border: 1.5px solid #d3d1c7;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c2c2a;
+  cursor: pointer;
+  font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.back-btn:hover {
+  background: #f0ede8;
+  border-color: #aaa89f;
+}

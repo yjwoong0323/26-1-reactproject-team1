@@ -1,0 +1,250 @@
+/* ───────────────────────────────────────────
+   Layout
+─────────────────────────────────────────── */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+  font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  background-color: #f0ede8;
+  min-height: 100vh;
+}
+
+/* ───────────────────────────────────────────
+   Header
+─────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d3d1c7;
+}
+
+.header-label {
+  font-size: 13px;
+  color: #888780;
+}
+
+/* ───────────────────────────────────────────
+   Instruction
+─────────────────────────────────────────── */
+.instruction {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2c2c2a;
+  background: #fff;
+  border-left: 3px solid #1d9e75;
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 16px;
+}
+
+/* ───────────────────────────────────────────
+   Problem List
+─────────────────────────────────────────── */
+.problem-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(5, auto);
+  grid-auto-flow: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* ───────────────────────────────────────────
+   Problem Row
+─────────────────────────────────────────── */
+.row {
+  background: #fff;
+  border: 0.5px solid #d3d1c7;
+  border-radius: 14px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+}
+
+.row.correct {
+  border-color: #1d9e75;
+  background: #e1f5ee;
+}
+
+.row.wrong {
+  border-color: #e24b4a;
+  background: #fcebeb;
+}
+
+.prob-num {
+  font-size: 16px;
+  font-weight: 500;
+  color: #888780;
+  min-width: 28px;
+}
+
+.prob-expr {
+  font-size: 26px;
+  font-weight: 500;
+  color: #2c2c2a;
+  flex: 1;
+  letter-spacing: 0.04em;
+}
+
+.prob-eq {
+  font-size: 26px;
+  font-weight: 500;
+  color: #888780;
+  margin-right: 8px;
+}
+
+.answer-wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.paren {
+  font-size: 26px;
+  color: #888780;
+}
+
+/* ───────────────────────────────────────────
+   Answer Input
+─────────────────────────────────────────── */
+.answer-input {
+  width: 72px;
+  height: 44px;
+  font-size: 24px;
+  font-weight: 500;
+  text-align: center;
+  border: none;
+  border-bottom: 2px solid #b4b2a9;
+  border-radius: 0;
+  background: transparent;
+  color: #2c2c2a;
+  outline: none;
+  padding: 0 4px;
+  -moz-appearance: textfield;
+}
+
+/* Chrome/Safari 스피너 숨김 */
+.answer-input::-webkit-outer-spin-button,
+.answer-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.answer-input.correct {
+  color: #0f6e56;
+  border-bottom-color: #1d9e75;
+}
+
+.answer-input.wrong {
+  color: #a32d2d;
+  border-bottom-color: #e24b4a;
+}
+
+/* ───────────────────────────────────────────
+   Result Icon
+─────────────────────────────────────────── */
+.result-icon {
+  font-size: 20px;
+  margin-left: 6px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.result-icon.correct {
+  color: #0f6e56;
+}
+
+.result-icon.wrong {
+  color: #a32d2d;
+}
+
+/* ───────────────────────────────────────────
+   Score Banner
+─────────────────────────────────────────── */
+.score-banner {
+  border-radius: 14px;
+  padding: 16px 20px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.score-banner.perfect {
+  background: #e1f5ee;
+  border: 0.5px solid #5dcaa5;
+}
+
+.score-banner.good {
+  background: #e6f1fb;
+  border: 0.5px solid #85b7eb;
+}
+
+.score-banner.ok {
+  background: #faeeda;
+  border: 0.5px solid #ef9f27;
+}
+
+.score-banner.low {
+  background: #fcebeb;
+  border: 0.5px solid #f09595;
+}
+
+.score-number {
+  font-size: 30px;
+  font-weight: 500;
+  color: #2c2c2a;
+}
+
+.score-total {
+  font-size: 18px;
+  color: #888780;
+  font-weight: 400;
+}
+
+.score-msg {
+  font-size: 15px;
+  color: #5f5e5a;
+  margin-top: 4px;
+}
+
+/* ───────────────────────────────────────────
+   Buttons
+─────────────────────────────────────────── */
+.btn-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-grade {
+  width: 180px;
+  height: 52px;
+  font-size: 20px;
+  font-weight: 500;
+  background: #1d9e75;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  letter-spacing: 0.06em;
+}
+
+.btn-grade:disabled {
+  background: #9fe1cb;
+  cursor: default;
+}
+
+.btn-reset {
+  width: 130px;
+  height: 52px;
+  font-size: 18px;
+  font-weight: 500;
+  background: #fff;
+  color: #2c2c2a;
+  border: 0.5px solid #b4b2a9;
+  border-radius: 14px;
+  cursor: pointer;
+}
