@@ -10,9 +10,6 @@ body {
   min-height: 100vh;
 }
 
-/* ───────────────────────────────────────────
-   Home Screen
-─────────────────────────────────────────── */
 .home {
   display: flex;
   flex-direction: column;
